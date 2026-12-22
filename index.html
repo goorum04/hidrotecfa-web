@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hidrotec · Lampista, calefacció i climatització a Andorra | Fontanero y calefacción</title>
-<meta name="description" content="Hidrotec, lampista a Andorra: calefacció, aire condicionat, climatització i fontaneria. Urgències. Fontanero y calefacción en Andorra la Vella, Escaldes, Encamp, La Massana y todo el Principado. Tel. +376 310 735.">
+<meta name="description" content="Hidrotec, lampista a Andorra: calefacció, aire condicionat, climatització i fontaneria. Urgències 24 h. Pressupost gratuït. Fontanero y calefacción en Andorra la Vella, Escaldes, Encamp, La Massana y todo el Principado. Tel. +376 310 735.">
 <link rel="canonical" href="https://hidrotecfa.com/">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -30,8 +30,91 @@
   "email": "faress@hidrotecfa.com",
   "founder": "Faress El Amraoui",
   "address": {"@type": "PostalAddress", "addressLocality": "Andorra la Vella", "postalCode": "AD500", "addressCountry": "AD"},
-  "areaServed": {"@type": "Country", "name": "Andorra"},
-  "knowsAbout": ["Calefacción", "Refrigeración", "Climatización", "Fontanería", "Lampisteria", "Calefacció", "Aire condicionat"]
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:00"}],
+  "description": "Lampista, calefacció, aire condicionat i fontaneria a totes les parròquies d'Andorra. Urgències 24 h. Pressupost gratuït.",
+  "priceRange": "Presupuesto gratuito",
+  "areaServed": [{"@type": "Country", "name": "Andorra"}, "Andorra la Vella", "Escaldes-Engordany", "Encamp", "Canillo", "La Massana", "Ordino", "Sant Julià de Lòria"],
+  "knowsAbout": ["Calderas", "Calderes", "Radiadores", "Suelo radiante", "Bombas de calor", "Aerotermia", "Calefacción", "Refrigeración", "Climatización", "Fontanería", "Lampisteria", "Calefacció", "Aire condicionat"]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "¿Atendéis urgencias de calefacción, agua o aire acondicionado en Andorra?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Atendemos urgencias las 24 horas, todos los días: calderas que no arrancan, sin calefacción, fugas de agua y averías de aire acondicionado. Llama al +376 310 735."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cuál es vuestro horario?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "De lunes a viernes de 8:00 a 17:00. Fuera de ese horario atendemos urgencias las 24 horas."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿En qué parroquias trabajáis?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "En todas: Andorra la Vella, Escaldes-Engordany, Encamp, Canillo, La Massana, Ordino y Sant Julià de Lòria."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Qué calderas y equipos reparáis?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Todo tipo de calderas (gasoil, gas, eléctricas y de condensación), radiadores, suelo radiante, bombas de calor, aerotermia, aire acondicionado y fontanería en general, de cualquier marca."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿El presupuesto tiene coste?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No, el presupuesto es gratuito y sin compromiso."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Trabajáis para viviendas y negocios?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí, hacemos instalaciones, mantenimiento y reparaciones en viviendas, comunidades, locales y empresas."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Atenen urgències a Andorra?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí, urgències 24 hores: calderes, calefacció, fuites d'aigua i aire condicionat. Truqueu al +376 310 735."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Quin horari teniu?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "De dilluns a divendres de 8:00 a 17:00, i urgències 24 hores."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "El pressupost és gratuït?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí, el pressupost és gratuït i sense compromís."
+   }
+  }
+ ]
 }
 </script>
 <style>
@@ -88,6 +171,12 @@ h2{font-size:clamp(26px,3.5vw,34px);line-height:1.2;margin:0 0 10px;font-weight:
 .contact-grid svg{width:26px;height:26px;color:var(--blue);flex-shrink:0}
 .contact-grid small{display:block;color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.8px;text-transform:uppercase}
 .contact-grid strong{font-size:17px;word-break:break-word}
+.faq{max-width:780px}
+.faq details{background:#fff;border:1px solid #DDE0E3;border-radius:12px;margin-bottom:10px}
+.faq summary{cursor:pointer;padding:16px 20px;font-weight:700;font-size:16.5px;min-height:44px;list-style-position:outside}
+.faq details p{margin:0;padding:0 20px 18px;color:var(--muted)}
+.hours{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.hours span{background:rgba(255,255,255,.1);border-radius:8px;padding:8px 12px;font-size:14px;font-weight:600}
 footer{background:var(--graf);color:#AEB4BA;font-size:14px}
 footer .bar{display:flex;height:3px}.bar b{flex:1}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:24px;padding-bottom:28px}
@@ -103,6 +192,7 @@ footer p{margin:0}
     <nav class="nav-links" aria-label="Principal">
       <a href="#servicios">Servicios</a>
       <a href="#zona">Zona</a>
+      <a href="#preguntas">Preguntas</a>
       <a href="#contacto">Contacto</a>
       <a class="btn btn-call" href="tel:+376310735"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Llamar</a>
     </nav>
@@ -115,11 +205,12 @@ footer p{margin:0}
         <span class="eyebrow" lang="ca"><i><b style="background:var(--blue-l)"></b><b style="background:var(--orange-l)"></b></i>Lampista · Calefacció · Aire condicionat</span>
         <h1>Calefacción, climatización y fontanería en Andorra</h1>
         <p class="lead">Instalación, mantenimiento y reparación para viviendas y negocios. Y si tienes una avería, atendemos urgencias.</p>
-        <p class="lead" lang="ca" style="font-size:16px;margin-top:-16px">Lampista a Andorra: instal·lació i reparació de calefacció, aire condicionat i fontaneria. Atenem urgències.</p>
+        <p class="lead" lang="ca" style="font-size:16px;margin-top:-16px">Lampista a Andorra: instal·lació i reparació de calefacció, aire condicionat i fontaneria. Urgències 24 hores i pressupost gratuït.</p>
         <div class="cta">
           <a class="btn btn-call" href="tel:+376310735"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+376 310 735</a>
           <a class="btn btn-ghost" href="mailto:faress@hidrotecfa.com?subject=Consulta%20desde%20la%20web"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Pedir presupuesto</a>
         </div>
+        <div class="hours"><span>Lunes a viernes 8:00–17:00</span><span>Urgencias 24 h</span><span>Presupuesto gratis</span></div>
       </div>
       <div class="hero-logo"><div class="disc"><img src="logo.webp" alt="Logotipo de Hidrotec" width="228" height="209"></div></div>
     </div>
@@ -127,7 +218,7 @@ footer p{margin:0}
 
   <div class="urgent">
     <div class="wrap">
-      <p>¿Una avería que no puede esperar? Atendemos urgencias.</p>
+      <p>¿Una avería que no puede esperar? Urgencias 24 horas, todos los días.</p>
       <a class="btn" href="tel:+376310735">Llamar ahora</a>
     </div>
   </div>
@@ -135,7 +226,7 @@ footer p{margin:0}
   <section id="servicios">
     <div class="wrap">
       <h2>Servicios</h2>
-      <p class="sub">Nos ocupamos de la instalación, el mantenimiento y las reparaciones.</p>
+      <p class="sub">Instalación, mantenimiento y reparación de todo tipo de calderas, aire acondicionado y fontanería, de cualquier marca.</p>
       <div class="grid">
         <article class="card"><div class="ic o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3.3.3 1.4 1.3 2.8 2.5 2.8z"/></svg></div><h3>Calefacción</h3><p>Instalación, revisión y reparación de sistemas de calefacción.</p></article>
         <article class="card"><div class="ic b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9M9 3l3 3 3-3M9 21l3-3 3 3"/></svg></div><h3>Refrigeración</h3><p>Instalación y mantenimiento de equipos de frío.</p></article>
@@ -155,10 +246,26 @@ footer p{margin:0}
     </div>
   </section>
 
+  <section id="preguntas">
+    <div class="wrap faq">
+      <h2>Preguntas frecuentes</h2>
+      <p class="sub">Lo que más nos preguntan.</p>
+        <details><summary>¿Atendéis urgencias de calefacción, agua o aire acondicionado en Andorra?</summary><p>Sí. Atendemos urgencias las 24 horas, todos los días: calderas que no arrancan, sin calefacción, fugas de agua y averías de aire acondicionado. Llama al +376 310 735.</p></details>
+        <details><summary>¿Cuál es vuestro horario?</summary><p>De lunes a viernes de 8:00 a 17:00. Fuera de ese horario atendemos urgencias las 24 horas.</p></details>
+        <details><summary>¿En qué parroquias trabajáis?</summary><p>En todas: Andorra la Vella, Escaldes-Engordany, Encamp, Canillo, La Massana, Ordino y Sant Julià de Lòria.</p></details>
+        <details><summary>¿Qué calderas y equipos reparáis?</summary><p>Todo tipo de calderas (gasoil, gas, eléctricas y de condensación), radiadores, suelo radiante, bombas de calor, aerotermia, aire acondicionado y fontanería en general, de cualquier marca.</p></details>
+        <details><summary>¿El presupuesto tiene coste?</summary><p>No, el presupuesto es gratuito y sin compromiso.</p></details>
+        <details><summary>¿Trabajáis para viviendas y negocios?</summary><p>Sí, hacemos instalaciones, mantenimiento y reparaciones en viviendas, comunidades, locales y empresas.</p></details>
+        <details lang="ca"><summary>Atenen urgències a Andorra?</summary><p>Sí, urgències 24 hores: calderes, calefacció, fuites d&#x27;aigua i aire condicionat. Truqueu al +376 310 735.</p></details>
+        <details lang="ca"><summary>Quin horari teniu?</summary><p>De dilluns a divendres de 8:00 a 17:00, i urgències 24 hores.</p></details>
+        <details lang="ca"><summary>El pressupost és gratuït?</summary><p>Sí, el pressupost és gratuït i sense compromís.</p></details>
+    </div>
+  </section>
+
   <section id="contacto">
     <div class="wrap">
       <h2>Contacto</h2>
-      <p class="sub">Llámanos o escríbenos y te respondemos lo antes posible.</p>
+      <p class="sub">Lunes a viernes de 8:00 a 17:00. Urgencias 24 horas. Presupuesto gratis.</p>
       <div class="contact-grid">
         <a href="tel:+376310735"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Teléfono y urgencias</small><strong>+376 310 735</strong></span></a>
         <a href="mailto:faress@hidrotecfa.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span><small>Correo</small><strong>faress@hidrotecfa.com</strong></span></a>
